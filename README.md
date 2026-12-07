@@ -1,6 +1,6 @@
 # Blazing Sun Node Chat
 
-A real-time, room-based chat application built with Node.js, Express and Socket.IO, served over HTTPS. Users pick a username and a room, then exchange messages, see who is online, and can share their location as a map image. Built as a learning project.
+A real-time, room-based chat application built with Node.js, Express and Socket.IO, served over HTTPS. Users pick a username and a room, then exchange messages, see who is online, and can share their location as a map image. An old playground from 2020, built as a learning project and kept for reference.
 
 ## Features
 
